@@ -1,0 +1,82 @@
+/* Finish Recording Button */
+#driver-recorder-finish-btn {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  padding: 15px;
+  background-color: #28a745;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  z-index: 2147483646; /* High z-index */
+  cursor: pointer;
+  box-shadow: 0 0 10px rgba(0,0,0,0.3);
+  font-family: sans-serif;
+  font-size: 16px;
+}
+
+/* Step Editor Modal */
+#driver-recorder-modal {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  background: white;
+  border: 1px solid #ccc;
+  padding: 20px;
+  z-index: 2147483647; /* Highest z-index */
+  box-shadow: 0 0 10px rgba(0,0,0,0.2);
+  border-radius: 8px;
+  font-family: sans-serif;
+  color: #333;
+}
+
+#driver-recorder-modal h3 {
+  margin-top: 0;
+  margin-bottom: 15px;
+  font-size: 18px;
+}
+
+#driver-recorder-modal p {
+  font-size: 14px;
+  margin-bottom: 15px;
+}
+
+#driver-recorder-modal code {
+  background: #eee;
+  padding: 2px 4px;
+  border-radius: 3px;
+  font-family: monospace;
+}
+
+#driver-recorder-modal input,
+#driver-recorder-modal textarea {
+  width: 95%;
+  padding: 8px;
+  margin-bottom: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+#driver-recorder-modal textarea {
+  min-height: 80px;
+  resize: vertical;
+}
+
+#driver-recorder-modal button {
+  padding: 10px 15px;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+#driver-recorder-modal-save {
+  background: #007bff;
+  margin-right: 10px;
+}
+
+#driver-recorder-modal-cancel {
+  background: #6c757d;
+}
